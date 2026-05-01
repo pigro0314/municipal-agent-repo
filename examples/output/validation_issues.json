@@ -1,0 +1,18 @@
+[
+  {
+    "issue_type": "invalid_quantity",
+    "severity": "high",
+    "date": "2026-04-30",
+    "location": "光新村三巷",
+    "description": "工程量小于或等于 0",
+    "suggested_action": "核对工程量来源"
+  },
+  {
+    "issue_type": "missing_photo_evidence",
+    "severity": "medium",
+    "date": "2026-04-30",
+    "location": "光新村三巷",
+    "description": "台账记录“管道安装”缺少对应照片证据",
+    "suggested_action": "补充现场照片或核对照片命名/归档目录"
+  }
+]
